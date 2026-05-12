@@ -19,3 +19,5 @@ Thumbs.db
 .claude/settings.local.json
 *storybook.log
 storybook-static
+
+/app/generated/prisma
